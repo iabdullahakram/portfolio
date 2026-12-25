@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { profile } from "@/data/profile";
+import { Analytics } from "@vercel/analytics/next";
 
 const englebert = Englebert({
   subsets: ["latin"],
@@ -38,6 +39,13 @@ export const metadata = {
     default: `${profile.name} — ${profile.role}`,
     template: `%s | ${profile.name}`,
   },
+  verification: {
+    other: {
+      "msvalidate.01": "5696078081F22AC84E865177765E16E4",
+    },
+  },
+
+
   description: profile.summary,
   keywords: [
     "Abdullah Akram",
@@ -104,6 +112,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
