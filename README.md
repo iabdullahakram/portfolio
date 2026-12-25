@@ -1,36 +1,181 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Abdullah Akram — Portfolio
 
-## Getting Started
+<div align="center">
 
-First, run the development server:
+**Mid-Level Software Engineer · Node.js & Python · Microsoft Azure & DevOps**
+
+[![Website](https://img.shields.io/badge/Website-abdullahchaudhary.me-e06d44?style=for-the-badge)](https://abdullahchaudhary.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-helloabdullah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/helloabdullah)
+[![GitHub](https://img.shields.io/badge/GitHub-iabdullahakram-181717?style=for-the-badge&logo=github)](https://github.com/iabdullahakram)
+
+</div>
+
+## 👋 About Me
+
+I am **Abdullah Akram**, a Mid-Level Software Engineer with **2+ years of commercial market experience** building frontend and backend applications with Node.js and Python.
+
+I enjoy turning complex ideas into clean, reliable software. My work spans SaaS platforms, AI automation, corporate websites, mobile applications, and backend systems. I am currently expanding into **Microsoft Azure, Cloud Computing, Linux, CI/CD, Docker, Infrastructure as Code, and DevOps**.
+
+- 📍 Location: Pakistan — remote and hybrid friendly
+- 🎓 Education: Superior University (2023–2027)
+- 💼 Current focus: Software Engineering, Cloud & DevOps
+- 🌐 Portfolio: [abdullahchaudhary.me](https://abdullahchaudhary.me)
+- 📧 Email: [apply.abdullahakram@outlook.com](mailto:apply.abdullahakram@outlook.com)
+
+## 🚀 Portfolio Overview
+
+This repository contains my personal portfolio website, built with Next.js and Tailwind CSS. It presents selected projects, case studies, technical skills, professional experience, contact options, and social profiles in a warm, responsive, accessible design.
+
+### Key Features
+
+- Bento-style responsive portfolio layout
+- Featured project showcase
+- 13-project case study archive
+- Dynamic project detail routes generated from project data
+- Dedicated About, Projects, and Contact pages
+- Custom 404 page
+- Dark/light page entrance and card hover animations
+- Mobile and desktop navigation
+- Google Font optimization through `next/font`
+- SEO metadata, Open Graph metadata, and JSON-LD structured data
+- Dynamic `robots.txt` and `sitemap.xml`
+- Direct email and WhatsApp contact actions
+
+## 🛠️ Tech Stack
+
+### Core Portfolio
+
+| Area | Technologies |
+| --- | --- |
+| Framework | Next.js 16, React 19 |
+| Language | JavaScript |
+| Styling | Tailwind CSS 4, custom CSS |
+| Icons | Phosphor Icons |
+| Fonts | Englebert, Quicksand, Rubik, Corinthia |
+| SEO | Metadata API, Open Graph, JSON-LD, sitemap, robots |
+
+### Engineering Skills
+
+- **Backend & APIs:** Node.js, Python, Django, REST APIs, Webhooks, Supabase, Firebase
+- **Frontend & Mobile:** React, Next.js, JavaScript, Tailwind CSS, Flutter
+- **Cloud & DevOps:** Microsoft Azure, Linux, Git & GitHub, CI/CD basics
+- **In Progress:** Docker and Infrastructure as Code
+
+## 📂 Featured Projects
+
+| Project | Category | Technologies |
+| --- | --- | --- |
+| [Voice Vista AI](https://voicevistaai.tech/) | SaaS · AI | Next.js, React, Supabase, Clerk, Vapi AI, Svix |
+| [AI Recruitment](https://airecruitment.works/) | AI Automation | Next.js, React, Tailwind CSS, OpenAI GPT API |
+| [Alsalam United](https://alsalamunited.com/) | Corporate · Full CRUD | Next.js, React, Tailwind CSS, Framer Motion |
+| [Point International](https://pointinternationalkwt.com/) | Corporate · Full CRUD | Next.js, React, Tailwind CSS, Lenis |
+| [Genzlancer Agency](https://genzlancer.com/) | Agency · PWA | React, Tailwind CSS, Framer Motion, GA4 |
+| [FlyEase Traveling](https://flyease.co.uk/) | Booking Platform | React, Tailwind CSS, PHP, Cloudflare CDN |
+| [MSW Foundation](https://mswfoundation.com/) | Non-Profit · Web App | React, TypeScript, Tailwind CSS, PHP |
+| Rupense Tracker | Mobile App | Flutter, Firebase |
+| Developer Talks | Mobile App | Flutter, Firebase |
+| [Bookstack University](https://github.com/mabdullahchaudhary/bookstack-university-project) | Backend · Python | Python, Django |
+| [ANS Real Estate](https://ans-real-estate-055.vercel.app/) | Static Landing Page | HTML, Tailwind CSS, JavaScript |
+| [Atif Anjum Portfolio](https://atifanjum.vercel.app/) | Portfolio Build | Next.js, Tailwind CSS |
+| [Maida Awan Portfolio](https://maidaawan.vercel.app/) | Portfolio Build | HTML5, CSS3, JavaScript |
+
+## 🧭 Pages
+
+| Route | Purpose |
+| --- | --- |
+| `/` | Introduction, experience, featured projects, and quick navigation |
+| `/projects` | Complete project archive |
+| `/projects/[slug]` | Generated project overview, highlights, technologies, and links |
+| `/about` | Career story, education, focus areas, and skill groups |
+| `/contact` | Email, WhatsApp, and social links |
+
+## 🗂️ Project Structure
+
+```text
+src/
+├── app/
+│   ├── about/page.js
+│   ├── contact/page.js
+│   ├── projects/
+│   │   ├── page.js
+│   │   └── [slug]/page.js
+│   ├── globals.css
+│   ├── layout.js
+│   ├── not-found.js
+│   ├── robots.js
+│   ├── sitemap.js
+│   └── template.js
+├── components/
+│   ├── Footer.jsx
+│   ├── Navbar.jsx
+│   └── ProjectCard.jsx
+└── data/
+    ├── profile.js
+    └── projects.js
+```
+
+## ▶️ Getting Started
+
+### Prerequisites
+
+- Node.js 20 or newer
+- npm, Yarn, pnpm, or Bun
+
+### Installation
+
+```bash
+git clone https://github.com/iabdullahakram/portfolio.git
+cd portfolio
+npm install
+```
+
+### Local Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Next.js development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Start the production server |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## ✏️ Updating Portfolio Content
 
-To learn more about Next.js, take a look at the following resources:
+- Edit personal information, skills, education, availability, and social URLs in `src/data/profile.js`.
+- Add or update projects, technologies, highlights, and live/source links in `src/data/projects.js`.
+- Update shared page structure and navigation in `src/app/` and `src/components/`.
+- Update colors and global styles in `src/app/globals.css`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔎 Search and Social Metadata
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The portfolio includes:
 
-## Deploy on Vercel
+- Person and software application JSON-LD structured data
+- Canonical URLs
+- Open Graph titles and descriptions
+- Project metadata generated for every dynamic project route
+- Sitemap and robots configuration
+- Metadata base URL configured for `https://abdullahchaudhary.me`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📬 Contact
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Portfolio:** [abdullahchaudhary.me](https://abdullahchaudhary.me)
+- **Email:** [apply.abdullahakram@outlook.com](mailto:apply.abdullahakram@outlook.com)
+- **LinkedIn:** [linkedin.com/in/helloabdullah](https://linkedin.com/in/helloabdullah)
+- **GitHub:** [github.com/iabdullahakram](https://github.com/iabdullahakram)
+- **WhatsApp:** [+92 316 4994643](https://wa.me/923164994643)
+
+---
+
+<div align="center">
+
+© Abdullah Akram — Building reliable software and growing toward Cloud & DevOps.
+
+</div>
