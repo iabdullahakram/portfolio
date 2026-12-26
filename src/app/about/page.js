@@ -2,22 +2,24 @@ import Link from "next/link";
 import {
   ArrowRight,
   Briefcase,
+  CheckCircle,
   CloudArrowUp,
   Code,
   GraduationCap,
   Heart,
+  MapPin,
   Sparkle,
 } from "@phosphor-icons/react/ssr";
 import { profile } from "@/data/profile";
 
 export const metadata = {
-  title: "About & Skills",
-  description: `Learn about ${profile.name} — ${profile.role} with 2 years of market experience in Node.js and Python, currently expanding into Microsoft Azure, Cloud Computing, and DevOps.`,
+  title: "About, Experience & Skills",
+  description: `Learn about ${profile.name} — ${profile.role} with ${profile.experienceYears} of experience across Future Tech, MSW Foundation, and Zee Concepts, currently expanding into Microsoft Azure, Cloud Computing, and DevOps.`,
   alternates: {
     canonical: "/about",
   },
   openGraph: {
-    title: `About & Skills | ${profile.name}`,
+    title: `About, Experience & Skills | ${profile.name}`,
     description: profile.summary,
     url: `${profile.siteUrl}/about`,
   },
@@ -37,10 +39,10 @@ export default function AboutPage() {
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
           I&apos;m a <strong className="font-semibold text-ink">{profile.role}</strong>{" "}
-          who enjoys turning complex ideas into simple, reliable software. Over
-          the past 2 years in the market, I&apos;ve built frontend and backend
-          apps using Node.js and Python — and right now, I&apos;m focused on
-          learning Cloud Computing and DevOps with Microsoft Azure.
+          with <strong className="font-semibold text-ink">{profile.experienceYears}</strong>{" "}
+          of commercial experience across full-stack development (Node.js &amp;
+          Python) and IT team leadership. Currently taking a focused step into
+          Cloud Computing and DevOps with Microsoft Azure.
         </p>
       </header>
 
@@ -51,11 +53,11 @@ export default function AboutPage() {
             <Briefcase size={24} weight="duotone" aria-hidden="true" />
           </span>
           <h2 className="mt-5 font-display text-2xl text-ink">
-            2 Years Experience
+            {profile.experienceYears} Experience
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-            Hands-on market experience building SaaS products, AI workflows, and
-            business websites across Node.js, Python, and Next.js.
+            Full-stack development and IT leadership across Future Tech,
+            Mehmooda Saleem Welfare Foundation, and Zee Concepts.
           </p>
         </div>
 
@@ -67,8 +69,8 @@ export default function AboutPage() {
             Cloud & DevOps
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-            Currently learning Microsoft Azure, Linux fundamentals, CI/CD
-            pipelines, and infrastructure automation to ship smarter.
+            Currently learning Microsoft Azure via PNY Trainings &amp; PSEB Tech
+            Destination — Linux, CI/CD, and cloud automation.
           </p>
         </div>
 
@@ -84,6 +86,77 @@ export default function AboutPage() {
               {profile.education.period}
             </span>
           </p>
+        </div>
+      </section>
+
+      {/* Full Experience Timeline */}
+      <section className="mt-12">
+        <div className="flex items-center gap-2">
+          <Briefcase size={22} weight="duotone" className="text-accent" aria-hidden="true" />
+          <h2 className="font-display text-3xl text-ink">Experience Timeline</h2>
+        </div>
+
+        <div className="mt-6 space-y-5">
+          {profile.experience.map((item) => (
+            <article
+              key={`${item.company}-${item.role}`}
+              className="card-hover rounded-[2rem] border border-border-soft bg-surface-elevated p-6 sm:p-8"
+            >
+              <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
+                <div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h3 className="font-display text-2xl text-ink">
+                      {item.role}
+                    </h3>
+                    {item.current && (
+                      <span className="rounded-full bg-sage/12 px-2.5 py-0.5 font-ui text-xs font-semibold text-sage">
+                        Current
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-1 font-ui text-sm font-semibold text-accent">
+                    {item.company}{" "}
+                    <span className="font-normal text-ink-muted">
+                      · {item.type}
+                    </span>
+                  </p>
+                </div>
+
+                <div className="flex flex-col items-start gap-1 sm:items-end">
+                  <span className="rounded-full border border-border-soft bg-surface px-3 py-1 font-ui text-xs font-medium text-ink">
+                    {item.period} · {item.duration}
+                  </span>
+                  <span className="inline-flex items-center gap-1 font-ui text-xs text-ink-muted">
+                    <MapPin size={12} weight="duotone" aria-hidden="true" />
+                    {item.location}
+                  </span>
+                </div>
+              </div>
+
+              <p className="mt-4 text-sm leading-relaxed text-ink-muted sm:text-base">
+                {item.summary}
+              </p>
+
+              {item.highlights.length > 0 && (
+                <ul className="mt-4 space-y-2.5">
+                  {item.highlights.map((bullet) => (
+                    <li
+                      key={bullet}
+                      className="flex items-start gap-2.5 text-sm leading-relaxed text-ink"
+                    >
+                      <CheckCircle
+                        size={18}
+                        weight="duotone"
+                        className="mt-0.5 shrink-0 text-sage"
+                        aria-hidden="true"
+                      />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </article>
+          ))}
         </div>
       </section>
 

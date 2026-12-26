@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
+  Briefcase,
   CloudCheck,
   Code,
   Compass,
@@ -47,11 +48,11 @@ export default function HomePage() {
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
               Mid-Level Software Engineer with{" "}
               <strong className="font-semibold text-ink">
-                2 years of real-world experience
+                2.5+ years of real-world experience
               </strong>{" "}
-              in Node.js and Python. Right now, I&apos;m growing into Cloud
-              Computing and DevOps with Microsoft Azure to build faster, safer
-              systems.
+              in Node.js, Python, and IT team leadership. Right now, I&apos;m
+              transitioning into Cloud Computing and DevOps with Microsoft Azure
+              to build faster, safer systems.
             </p>
           </div>
 
@@ -87,7 +88,9 @@ export default function HomePage() {
               </span>
             </div>
             <div className="mt-5">
-              <p className="font-display text-4xl text-ink">2+ Years</p>
+              <p className="font-display text-4xl text-ink">
+                {profile.experienceYears}
+              </p>
               <p className="mt-1 text-sm text-ink-muted">
                 Shipping frontend & backend apps in Node.js, Python & Next.js.
               </p>
@@ -109,7 +112,7 @@ export default function HomePage() {
                 Azure & DevOps
               </h2>
               <p className="mt-1 text-sm text-ink-muted">
-                Leveling up in Linux, cloud basics, CI/CD pipelines & automation.
+                PNY Trainings & PSEB Tech Destination — Linux, CI/CD & cloud.
               </p>
             </div>
           </div>
@@ -141,6 +144,55 @@ export default function HomePage() {
         <div className="mt-7 grid grid-cols-1 gap-5 md:grid-cols-3">
           {featuredProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} />
+          ))}
+        </div>
+      </section>
+
+      {/* ================= EXPERIENCE TIMELINE ================= */}
+      <section className="mt-14 rounded-[2rem] border border-border-soft bg-surface-elevated p-7 sm:p-10">
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span className="inline-flex items-center gap-1.5 font-ui text-xs font-bold uppercase tracking-wider text-sage">
+              <Briefcase size={16} weight="duotone" aria-hidden="true" />
+              Career Journey
+            </span>
+            <h2 className="mt-1.5 font-display text-3xl text-ink sm:text-4xl">
+              Where I&apos;ve worked
+            </h2>
+          </div>
+
+          <Link
+            href="/about"
+            className="link-underline inline-flex items-center gap-1.5 font-ui text-sm font-semibold text-accent"
+          >
+            Full experience & skills
+            <ArrowUpRight size={16} weight="bold" aria-hidden="true" />
+          </Link>
+        </div>
+
+        <div className="mt-8 space-y-4">
+          {profile.experience.slice(0, 4).map((item) => (
+            <div
+              key={`${item.company}-${item.role}`}
+              className="card-hover flex flex-col justify-between gap-3 rounded-2xl border border-border-soft bg-canvas p-5 sm:flex-row sm:items-center"
+            >
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <h3 className="font-display text-xl text-ink">{item.role}</h3>
+                  {item.current && (
+                    <span className="rounded-full bg-sage/12 px-2.5 py-0.5 font-ui text-[11px] font-semibold text-sage">
+                      Current
+                    </span>
+                  )}
+                </div>
+                <p className="mt-1 text-sm font-medium text-ink-muted">
+                  {item.company} · {item.type}
+                </p>
+              </div>
+              <span className="shrink-0 rounded-full border border-border-soft bg-surface-elevated px-3 py-1 font-ui text-xs font-medium text-ink-muted">
+                {item.period}
+              </span>
+            </div>
           ))}
         </div>
       </section>
