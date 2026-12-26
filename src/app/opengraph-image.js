@@ -49,9 +49,16 @@ export default function OpenGraphImage() {
                 backgroundColor: "#3A8D7B",
               }}
             />
-            Open to Software Engineering, Cloud &amp; DevOps Roles
+            <span>Open to Full-Stack, Cloud &amp; DevOps Roles</span>
           </div>
-          <div style={{ fontSize: "24px", color: "#6E625D", fontWeight: 600 }}>
+          <div
+            style={{
+              display: "flex",
+              fontSize: "24px",
+              color: "#6E625D",
+              fontWeight: 600,
+            }}
+          >
             abdullahchaudhary.me
           </div>
         </div>
@@ -60,6 +67,9 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
           <div
             style={{
+              display: "flex",
+              flexDirection: "row",
+              gap: "18px",
               fontSize: "78px",
               fontWeight: 800,
               color: "#2B2523",
@@ -67,17 +77,19 @@ export default function OpenGraphImage() {
               letterSpacing: "-2px",
             }}
           >
-            Abdullah <span style={{ color: "#E06D44" }}>Akram.</span>
+            <span>Abdullah</span>
+            <span style={{ color: "#E06D44" }}>Akram.</span>
           </div>
           <div
             style={{
+              display: "flex",
               fontSize: "34px",
               color: "#6E625D",
               maxWidth: "920px",
               lineHeight: 1.3,
             }}
           >
-            Mid-Level Software Engineer · 2+ Years in Node.js &amp; Python ·
+            Mid-Level Software Engineer · 2.5+ Years in Node.js &amp; Python ·
             Growing into Microsoft Azure &amp; DevOps
           </div>
         </div>
@@ -89,6 +101,7 @@ export default function OpenGraphImage() {
               <div
                 key={item}
                 style={{
+                  display: "flex",
                   backgroundColor: "#FFFCF8",
                   border: "2px solid #F0D9C6",
                   color: "#2B2523",
